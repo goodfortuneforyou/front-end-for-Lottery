@@ -3,6 +3,7 @@ import { useWeb3Contract, useMoralis } from "react-moralis";
 import { Input, Button, useNotification, ConnectButton } from "web3uikit";
 import { abi, contractAddresses } from "../constants";
 import { ethers } from "ethers";
+
 export default function Game() {
   const { chainId: chainIdHex, isWeb3Enabled } = useMoralis();
   const chainId = parseInt(chainIdHex);
